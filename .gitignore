@@ -1,0 +1,23 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor & R artifacts
+.history/
+.vscode/
+.RData
+.Rhistory
+outputs/.RData
+outputs/.Rhistory
+
+# Coursework submission archives & private student-ID docs
+*.rar
+*.zip
+outputs/*.docx
+outputs/Credit_Risk_Assignment_Report.md
+
+# Legacy duplicate charts (canonical English figures live in outputs/figures_en/)
+outputs/*.png
+!outputs/figures_en/*.png
