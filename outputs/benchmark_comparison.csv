@@ -1,0 +1,5 @@
+Model,Test_AUC,Test_Gini,Test_KS_%,Brier_Score,BSS,Cal_Slope,Cal_Intercept,Interpretability
+PAY_1-Only WoE Logit (Baseline),0.7002,0.4005,35.99,0.143,0.1701,0.9622,-0.0344,High (1 variable)
+Raw-Feature L2 Logit (21 vars),0.7259,0.4517,39.57,0.1453,0.1564,0.9263,-0.079,"Medium (linear, outlier-sensitive)"
+"WoE Behavioral Scorecard (11 vars, MLE)",0.7619,0.5239,39.76,0.139,0.193,0.9369,-0.0607,High (additive lookup table)
+HistGradientBoosting (21 vars),0.7769,0.5538,42.18,0.1362,0.2097,1.03,0.0442,Low (black-box tree ensemble)
